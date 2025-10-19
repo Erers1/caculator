@@ -1,0 +1,91 @@
+@font-face {
+    font-family: SpaceMono;
+    src: url(Const/SpaceMono-Bold.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: SpaceMono;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #f0f0f0
+}
+.container{
+    width: 400px;
+    height: 550px;
+    border: 5px solid #242333;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #FFFFFF;
+}
+
+.screen input{
+    width: 100%;
+    height: 100px;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 2px solid #242333;
+    border-radius: 5px;
+    padding: 20px 20px;
+    background-color: transparent;
+    font-size: 40px;
+}
+.btn{
+    width: 100%;
+    height: 70%;
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+.btn button{
+    /* background-color: #55c2da; */
+    cursor: pointer;
+    box-shadow: 0 0 5px;
+    border-radius: 10px;
+    font-size: 40px;
+    transition: all 0.5s;
+    background-color: #01B0D3;
+}
+.btn button:hover{
+    transform: translateY(-5px);
+    background-color: #242333;
+    color: #FFFFFF;
+    box-shadow: #FFFFFF 0 0 10px 0;
+}
+.btn #backspace{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: 4/3;
+}
+.btn #clearscreen{    
+    grid-area: 4/3;
+}
+.btn #btnsum{
+    grid-area: 1/4;
+}
+.btn #btnsub{
+    grid-area: 2/4;
+}
+.btn #btnmulti{
+    grid-area: 3/4;
+}
+.btn #btndivi{
+    grid-area: 4/4;
+}
+.btn #num0{
+    grid-area: 4/1/4/2;
+}
+.btn #equal{
+    grid-area: 4/2;
+}

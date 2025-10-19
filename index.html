@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Const/business.png">
+</head>
+<body>
+    <div class="container">
+        <div class="screen">
+            <input id="algebra" readonly>
+        </div>
+        <div class="btn">
+            <button onclick="clearscreen()" id="clearscreen">C</button>
+            <button onclick="clicked('0')" type="submit" id="num0">0</button>
+            <button onclick="clicked('1')" type="submit" id="num1">1</button>
+            <button onclick="clicked('2')" type="submit" id="num2">2</button>
+            <button onclick="clicked('3')" type="submit" id="num3">3</button>
+            <button onclick="clicked('4')" type="submit" id="num4">4</button>
+            <button onclick="clicked('5')" type="submit" id="num5">5</button>
+            <button onclick="clicked('6')" type="submit" id="num6">6</button>
+            <button onclick="clicked('7')" type="submit" id="num7">7</button>
+            <button onclick="clicked('8')" type="submit" id="num8">8</button>
+            <button onclick="clicked('9')" type="submit" id="num9">9</button>
+            <button onclick="displayresult()" type="submit" id="equal">=</button>
+            <button onclick="clicked('+')" type="submit" id="btnsum">+</button>
+            <button onclick="clicked('-')" type="submit" id="btnsub">-</button>
+            <button onclick="clicked('*')" type="submit" id="btnmulti">x</button>
+            <button onclick="clicked('/')" type="submit" id="btndivi">/</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
